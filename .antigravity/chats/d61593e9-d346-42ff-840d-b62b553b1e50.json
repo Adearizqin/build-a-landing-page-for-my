@@ -4,5 +4,18 @@
   "createdAt": "2026-12-20T16:38:26.544Z",
   "filename": "d61593e9-d346-42ff-840d-b62b553b1e50.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "3ae48b61-06aa-4869-963b-d8b925b7cb14",
+      "role": "user",
+      "content": "Build a landing page for my business",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-20T16:38:59.623Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
